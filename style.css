@@ -1,0 +1,136 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    /* background: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial,sans-serif;
+    background: linear-gradient(
+        135deg,
+        #ffe6f0,
+        #fff4cc,
+        #dff9ff
+    );
+}
+.container{
+    /* background-color: yellow; */
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+h1{
+    font-size: 40px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    color: #666;
+    margin-bottom: 20px;
+}
+
+#loading{
+    margin-bottom: 15px;
+    font-weight: bold;
+    color: #666;
+}
+
+#video{
+    /* background: red; */
+    width: 100%;
+    max-width: 650px;
+    border: 8px solid white;
+    border-radius: 20px;
+    box-shadow: 0px 10px 30px rgba(0,0,0, 0.15);
+}
+
+.buttons{
+    margin-top: 20px;
+    display:flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+button{
+border: none;
+border-radius: 40px;
+padding: 14px 25px;
+font-size: 13px;
+font-weight: bold;
+color: #ffff;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover{
+    transform: translateY(-3px);
+}
+#captureBtn{
+    background-color: #ff83a8;
+}
+#downloadBtn{
+    background-color: #7b98ff;
+}
+#downloadBtn:disabled{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#polaroid{
+    width: 320px;
+    margin: 40px auto;
+    background-color: white;
+    padding: 15px 15px 60px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+    transform: rotate(-2deg);
+
+}
+#photo{
+    width: 100%;
+    min-height: 220px;
+    object-fit: cover;
+    border: none;
+    border-radius: 5px;
+}
+#caption{
+    margin-top: 15px;
+    color: #555;
+    font-style: italic;
+}
+#canvas{
+    display: none;
+}
+@media (max-width:768px) {
+    h1{
+        font-size: 30px;
+    }
+    #polaroid{
+        width: 280px;
+    }
+}
+@media(max-width:480px){
+    h1{
+        font-size: 24px;
+    }
+    .buttons{
+        flex-direction: column;
+        align-items: center;
+    }
+    button{
+        width: 250px;
+    }
+    #polaroid{
+        width: 100%;
+        max-width: 280px;
+    }
+}
